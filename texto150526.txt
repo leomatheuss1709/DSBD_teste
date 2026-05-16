@@ -1,4 +1,4 @@
-teste aula 15052026
+Adicionei texto aqui teste aula 15052026
 
 teste aula github 15052026 -> 21:50hrs
 
@@ -11,3 +11,10 @@ teste aula github 15052026 -> 22:06hrs pós perder uma versão
 teste aula github 15052026 -> 22:09hrs tô cansado
 
 teste aula github 15052026 -> 22:10hrs quero ir embora
+
+Adicionei texto aqui -> 22:16hrs
+
+Mais texto add -> 22:20hrs
+
+
+tá add mais coisa -> teste_branch -> 22:22hrs
